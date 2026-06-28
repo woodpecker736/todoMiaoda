@@ -1,0 +1,106 @@
+
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 待办事项应用 - 清新蓝色调设计系统 */
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        --background: 210 40% 98%;
+        --foreground: 215 25% 27%;
+        --card: 0 0% 100%;
+        --card-foreground: 215 25% 27%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 215 25% 27%;
+        --primary: 217 91% 60%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 214 95% 93%;
+        --secondary-foreground: 217 91% 40%;
+        --muted: 214 32% 91%;
+        --muted-foreground: 215 16% 47%;
+        --accent: 214 95% 93%;
+        --accent-foreground: 217 91% 40%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 217 91% 60%;
+        --chart-1: 217 91% 60%;
+        --chart-2: 173 58% 39%;
+        --chart-3: 197 37% 24%;
+        --chart-4: 43 74% 66%;
+        --chart-5: 27 87% 67%;
+        --sidebar-background: 0 0% 98%;
+        --sidebar-foreground: 240 5.3% 26.1%;
+        --sidebar-primary: 217 91% 60%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 214 95% 93%;
+        --sidebar-accent-foreground: 217 91% 40%;
+        --sidebar-border: 214 32% 91%;
+        --sidebar-ring: 217 91% 60%;
+        --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%);
+        --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+        --shadow-hover: 0 4px 12px 0 rgba(59, 130, 246, 0.15);
+    }
+
+    .dark {
+        --background: 222 47% 11%;
+        --foreground: 210 40% 96%;
+        --card: 222 47% 14%;
+        --card-foreground: 210 40% 96%;
+        --popover: 222 47% 14%;
+        --popover-foreground: 210 40% 96%;
+        --primary: 217 91% 60%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 217 33% 20%;
+        --secondary-foreground: 210 40% 96%;
+        --muted: 217 33% 20%;
+        --muted-foreground: 215 20% 65%;
+        --accent: 217 33% 20%;
+        --accent-foreground: 210 40% 96%;
+        --destructive: 0 63% 31%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 217 33% 20%;
+        --input: 217 33% 20%;
+        --ring: 217 91% 60%;
+        --chart-1: 217 91% 60%;
+        --chart-2: 160 60% 45%;
+        --chart-3: 30 80% 55%;
+        --chart-4: 280 65% 60%;
+        --chart-5: 340 75% 55%;
+        --sidebar-background: 222 47% 11%;
+        --sidebar-foreground: 210 40% 96%;
+        --sidebar-primary: 217 91% 60%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 217 33% 20%;
+        --sidebar-accent-foreground: 210 40% 96%;
+        --sidebar-border: 217 33% 20%;
+        --sidebar-ring: 217 91% 60%;
+        --gradient-primary: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+        --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.2), 0 1px 2px -1px rgba(0, 0, 0, 0.2);
+        --shadow-hover: 0 4px 12px 0 rgba(59, 130, 246, 0.25);
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+}
+
+@layer utilities {
+    .gradient-text {
+        background-image: var(--gradient-primary);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+}
